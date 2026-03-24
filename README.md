@@ -1,4 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SyncSense — Cross-System Workflow Reliability Analysis
+
+A premium portfolio case-study project demonstrating **Product Analyst** skills in cross-system data reliability analysis, failure pattern identification, and actionable product recommendations.
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06b6d4) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-latest-000)
+
+## What is SyncSense?
+
+SyncSense is a mock Product Analyst investigation tool that helps monitor and analyze cross-system record syncing between **System A** (source) and **System B** (destination). It answers:
+
+- Which records synced successfully?
+- Which records failed, and why?
+- What patterns exist across failures?
+- What actions improve reliability?
+
+## Features
+
+- **Dashboard Overview** — Summary cards, success rate, and top failure reasons
+- **Records Table** — Searchable, filterable, sortable table of 36 sync records
+- **Record Detail Drawer** — Field mapping, validation checks, sync history, analyst notes
+- **Failure Analysis** — Categorized breakdown of all failure patterns with severity
+- **Recommendations** — 8 prioritized product improvements with expected impact
+- **Case Study** — Problem statement, workflow overview, edge cases, testing strategy, rollout plan, and success metrics
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **shadcn/ui**
+- **Recharts** + **Lucide Icons**
+- Mock JSON data only — no backend or authentication
 
 ## Getting Started
 
